@@ -1,0 +1,136 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  list-style-type: none;
+}
+
+:root {
+  --primary-color: #6c2bd9;
+  --secondary-color: #8f5bff;
+  --background-color: #f4f4f4;
+  --text-color: #1e1e1e;
+  --link-color: #6c2bd9;
+  --link-hover-color: #5220a8;
+}
+
+a {
+  display: inline-block;
+  color: #fff;
+  text-decoration: none;
+}
+
+body {
+  background-color: var(--background-color);
+}
+
+header {
+  position: sticky;
+  width: 100%;
+  color: #f4f4f4;
+  padding: 12px;
+  background-color: var(--primary-color);
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.links a {
+  padding: 6px 12px;
+  color: #fff;
+}
+
+.conteudo {
+  margin-top: 24px;
+}
+
+.titulo {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.subtitulo {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* projetos */
+.projetos {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  margin-top: 24px;
+}
+
+.projetos li {
+  background-color: #e2e0e0;
+  padding: 20px;
+  border-radius: 4px;
+}
+
+.titulo-projeto {
+  color: var(--text-color);
+  font-size: 24px;
+}
+
+.desc-projeto {
+  margin-top: 12px;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--text-color);
+}
+
+footer {
+  background-color: var(--primary-color);
+  color: var(--background-color);
+  position: fixed;
+  width: 100%;
+  text-align: center;
+  padding: 20px;
+  bottom: 0;
+}
+
+@media (width <= 480px) {
+  .header {
+    flex-direction: column;
+    gap: 12px;
+  }
+  .conteudo {
+    padding: 0 20px;
+    margin-bottom: 60px;
+  }
+  .projetos {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (width <= 768px) {
+  .header {
+    flex-direction: column;
+    gap: 12px;
+  }
+  .conteudo {
+    padding: 0 20px;
+    margin-bottom: 60px;
+  }
+  .projetos {
+    grid-template-columns: 1fr;
+  }
+}
